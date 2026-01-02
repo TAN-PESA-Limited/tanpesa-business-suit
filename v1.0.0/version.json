@@ -1,0 +1,8 @@
+{
+    "version": "1.0.0",
+    "releaseDate": "2026-01-03",
+    "downloadUrl": "https://github.com/TAN-PESA-Limited/tanpesa-business-suit/releases/download/v1.0.0/TanpesaBusinessSuiteInstaller.exe",
+    "releaseNotes": "Initial release of Tanpesa Business Suite.\n\n- Dashboard with sales overview\n- Multi-line product sales chart\n- Modern dark theme UI\n- Point of Sale system\n- Product management\n- Customer management\n- Inventory tracking\n- Reports and analytics",
+    "mandatory": false,
+    "minVersion": "0.0.0"
+}
